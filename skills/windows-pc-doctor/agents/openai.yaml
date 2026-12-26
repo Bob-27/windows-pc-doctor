@@ -1,0 +1,4 @@
+interface:
+  display_name: "Windows 电脑医生"
+  short_description: "只读排查 Windows 黑屏蓝屏、卡顿和网络问题，核对修复效果"
+  default_prompt: "请用 $windows-pc-doctor 先做只读排查，说明证据、可能原因和下一步，未经我确认不要改设置。"

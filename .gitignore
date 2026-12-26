@@ -1,0 +1,14 @@
+# Keep machine-specific exports and local tooling out of commits.
+/reports/
+/local/
+*.dmp
+*.etl
+*.evtx
+*.log
+*.zip
+*.exe
+*.pem
+.env*
+*.local.json
+Thumbs.db
+.DS_Store
